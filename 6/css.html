@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contoh Background CSS Lengkap</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+    body {
+      background: #f6f7fb;
+      color: #111;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    h1 { text-align: center; margin-bottom: 20px; }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    /* 1. Background warna */
+    .bg-color {
+      background-color: violet;
+      color: white;
+      border-radius: 8px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    /* 2. Gradasi */
+    .bg-gradient {
+      background: rgb(34,193,195);
+      background: linear-gradient(90deg, rgba(34,193,195,1) 0%, rgba(240,45,253,1) 100%);
+      color: white;
+      border-radius: 8px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    /* 3. Gambar background cover */
+    .bg-image {
+      background-image: url('background.jpg'); /* ganti sesuai file kamu */
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      border-radius: 8px;
+      min-height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    }
+
+    /* 4. Repeat / tile */
+    .bg-tile {
+      background-image: url('background.jpg');
+      background-repeat: repeat;
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    /* 5. SVG background */
+    .bg-svg {
+      background-image: url('wave.svg'); /* pastikan ada file wave.svg */
+      background-repeat: no-repeat;
+      background-position: bottom center;
+      background-size: contain;
+      border-radius: 8px;
+      padding: 3rem 1rem 6rem;
+      text-align: center;
+    }
+
+    /* 6. Glassmorphism blur */
+    .bg-blur-demo {
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-position: center;
+      border-radius: 12px;
+      min-height: 300px;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+    }
+    .glass {
+      background: rgba(255,255,255,0.45);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      padding: 16px;
+      max-width: 400px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Contoh Background CSS</h1>
+
+  <div class="card">
+    <h2>1. Background Warna</h2>
+    <div class="bg-color">Ini contoh background-color: violet</div>
+  </div>
+
+  <div class="card">
+    <h2>2. Background Gradient</h2>
+    <div class="bg-gradient">Ini contoh linear-gradient warna</div>
+  </div>
+
+  <div class="card">
+    <h2>3. Background Gambar (Cover)</h2>
+    <div class="bg-image">Teks di atas gambar</div>
+  </div>
+
+  <div class="card">
+    <h2>4. Background Repeat</h2>
+    <div class="bg-tile">Contoh background-repeat: repeat</div>
+  </div>
+
+  <div class="card">
+    <h2>5. SVG Sebagai Background</h2>
+    <div class="bg-svg">SVG vektor tidak pecah saat diperbesar</div>
+  </div>
+
+  <div class="card">
+    <h2>6. Efek Blur (Glassmorphism)</h2>
+    <div class="bg-blur-demo">
+      <div class="glass">
+        Ini efek <code>backdrop-filter: blur(8px)</code>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

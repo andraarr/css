@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contoh Cara Menulis CSS di HTML</title>
+
+  <!-- Internal CSS -->
+  <style type="text/css">
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding: 20px;
+      color: #333;
+    }
+    h2.internal {
+      color: #336699;
+      font-size: 28px;
+    }
+    p.internal {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+  </style>
+
+  <!-- External CSS -->
+  <!-- Anda bisa buat file bernama style-ku.css dengan kode di bawah dan hubungkan -->
+  <!-- <link rel="stylesheet" type="text/css" href="style-ku.css"> -->
+</head>
+<body>
+
+  <!-- Contoh Internal CSS -->
+  <h2 class="internal">Contoh Internal CSS</h2>
+  <p class="internal">
+    Ini adalah paragraf yang menggunakan <i>internal CSS</i>. Kode CSS ditulis dalam tag &lt;style&gt; di bagian head dari halaman. :contentReference[oaicite:1]{index=1}
+  </p>
+
+  <!-- Contoh External CSS (hipotetis) -->
+  <h2 class="external">Contoh External CSS</h2>
+  <p class="external">
+    Kode CSS ada di file terpisah (misalnya <code>style-ku.css</code>) dan dihubungkan dengan tag &lt;link&gt;. :contentReference[oaicite:2]{index=2}
+  </p>
+
+  <!-- Contoh Inline CSS -->
+  <h2 style="color: #993333; font-size: 26px;">Contoh Inline CSS</h2>
+  <p style="font-weight: bold; background-color: #ffecec; padding: 10px;">
+    Ini adalah paragraf yang menggunakan <i>inline CSS</i> — style ditulis langsung di atribut <code>style</code> dari elemen HTML. :contentReference[oaicite:3]{index=3}
+  </p>
+
+</body>
+</html>

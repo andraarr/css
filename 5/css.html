@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contoh CSS Color — PetaniKode</title>
+  <style>
+    body {
+      padding: 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    h1, h2, h3 {
+      margin-top: 1.5em;
+    }
+    h1 {
+      font-size: 2rem;
+      color: #1a202c;
+    }
+    h2 {
+      font-size: 1.5rem;
+      color: #2d3748;
+    }
+    .warna-nama {
+      color: teal;
+    }
+    .warna-hexa-3 {
+      color: #0f0; /* sama dengan #00ff00 */
+    }
+    .warna-hexa-6 {
+      color: #1e90ff;
+    }
+    .warna-rgb {
+      color: rgb(255, 165, 0); /* orange */
+    }
+    .warna-rgba {
+      color: rgba(255, 0, 0, 0.5); /* merah transparan 50% */
+    }
+    .warna-hsl {
+      color: hsl(120, 100%, 25%); /* hijau yang gelap */
+    }
+    .warna-hsla {
+      color: hsla(240, 100%, 50%, 0.6); /* biru setengah transparan */
+    }
+    .gradient-teks {
+      background: linear-gradient(90deg, #22c1c3, #f45c43);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      /* fallback */
+      color: #22c1c3;
+    }
+    .kotak-demo {
+      padding: 15px;
+      margin: 10px 0;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    code {
+      background-color: #e2e8f0;
+      padding: 2px 4px;
+      border-radius: 3px;
+      font-family: monospace;
+    }
+    footer {
+      margin-top: 2em;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Contoh Penggunaan <code>color</code> di CSS</h1>
+  <p>Materi dari <strong>CSS: Cara Mewarnai Teks dengan CSS</strong> (PetaniKode).</p>
+
+  <div class="kotak-demo">
+    <h2>1. Nama Warna (Color Keywords)</h2>
+    <p class="warna-nama">Teks ini memakai nama warna <code>teal</code>.</p>
+  </div>
+
+  <div class="kotak-demo">
+    <h2>2. Kode Heksadesimal</h2>
+    <p class="warna-hexa-3">Contoh kode hexa 3 digit: <code>#0f0</code></p>
+    <p class="warna-hexa-6">Contoh kode hexa 6 digit: <code>#1e90ff</code></p>
+  </div>
+
+  <div class="kotak-demo">
+    <h2>3. Fungsi <code>rgb()</code> dan <code>rgba()</code></h2>
+    <p class="warna-rgb">Contoh <code>rgb(255, 165, 0)</code> (orange).</p>
+    <p class="warna-rgba">Contoh <code>rgba(255, 0, 0, 0.5)</code> (merah transparan 50%).</p>
+  </div>
+
+  <div class="kotak-demo">
+    <h2>4. Fungsi <code>hsl()</code> dan <code>hsla()</code></h2>
+    <p class="warna-hsl">Contoh <code>hsl(120, 100%, 25%)</code> (hijau gelap).</p>
+    <p class="warna-hsla">Contoh <code>hsla(240, 100%, 50%, 0.6)</code> (biru dengan transparansi).</p>
+  </div>
+
+  <div class="kotak-demo">
+    <h2>5. Gradasi Warna pada Teks</h2>
+    <p class="gradient-teks">Teks ini memakai gradasi yang terpotong pada teks.</p>
+    <p>Catatan: properti <code>color</code> belum mendukung gradasi secara langsung, jadi digunakan trik background + clip.</p>
+  </div>
+
+  <footer>
+    &copy; 2025 — Contoh dibuat berdasarkan tutorial PetaniKode. Belajar terus! 😊
+  </footer>
+</body>
+</html>

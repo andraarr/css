@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contoh CSS: Sintaks Dasar</title>
+
+  <style>
+    /* =======================
+       Contoh Komentar CSS
+       ======================= */
+
+    /* Selektor tag */
+    h1 {
+      color: red;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    /* Selektor class */
+    .bg-yellow {
+      background-color: yellow;
+      padding: 10px;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    /* Selektor ID */
+    #header {
+      background: grey;
+      color: white;
+      padding: 10px;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    /* Selektor atribut */
+    input[type=text] {
+      background: lightyellow;
+      border: 1px solid #666;
+      padding: 5px;
+      border-radius: 5px;
+    }
+
+    /* Banyak selektor sekaligus */
+    h2, h3, h4, h5, h6 {
+      color: teal;
+      margin-top: 0;
+    }
+
+    /* Contoh font-family dengan fallback */
+    p.nice-font {
+      font-family: "Times New Roman", Georgia, serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* Komentar bisa untuk menonaktifkan properti */
+    div.comment-test {
+      /* color: blue; */
+      color: green;
+      font-weight: bold;
+    }
+
+    body {
+      font-family: sans-serif;
+      background: #f7f7f7;
+      color: #222;
+      margin: 2rem;
+    }
+
+    section {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="header">
+    <h1>Contoh Sintaks CSS</h1>
+  </div>
+
+  <section class="bg-yellow">
+    <h2>Class Selector</h2>
+    <p>Bagian ini menggunakan class <code>.bg-yellow</code> sehingga latar belakangnya kuning.</p>
+  </section>
+
+  <section>
+    <h3>Multiple Selector</h3>
+    <p class="nice-font">
+      Paragraf ini menggunakan <code>font-family</code> "Times New Roman" dengan fallback Georgia/serif.
+    </p>
+  </section>
+
+  <section>
+    <h3>Selector Atribut</h3>
+    <label for="nama-input">Masukkan teks:</label><br/>
+    <input type="text" id="nama-input" placeholder="Tulis sesuatu…" />
+  </section>
+
+  <section>
+    <h3>Komentar dalam CSS</h3>
+    <div class="comment-test">
+      Properti <code>color: blue;</code> dikomentari, sehingga warna yang dipakai adalah <code>green</code>.
+    </div>
+  </section>
+
+</body>
+</html>

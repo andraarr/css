@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh CSS Sizing</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    h1 {
+      font-size: 2rem;       /* ukuran relatif terhadap root font */
+      margin-bottom: 0.5em;
+    }
+
+    .fixed-box {
+      width: 300px;            /* ukuran tetap */
+      height: 150px;
+      background: #e3f2fd;
+      border: 1px solid #90caf9;
+      margin-bottom: 20px;
+      padding: 10px;
+    }
+
+    .relative-box {
+      width: 50%;              /* setengah dari elemen induk */
+      height: auto;
+      background: #fff9c4;
+      border: 1px solid #fbc02d;
+      margin-bottom: 20px;
+      padding: 1em;
+    }
+
+    .viewport-box {
+      width: 90vw;             /* lebar relatif viewport */
+      height: 30vh;            /* tinggi relatif viewport */
+      background: #c8e6c9;
+      border: 1px solid #388e3c;
+      margin-bottom: 20px;
+      padding: 1em;
+    }
+
+    .font-size-test {
+      font-size: 1.5em;        /* 1.5× ukuran font induk */
+      background: #fce4ec;
+      border: 1px solid #f06292;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Contoh CSS Sizing</h1>
+
+  <div class="fixed-box">
+    Kotak ukuran **tetap**: width = 300px, height = 150px.
+  </div>
+
+  <div class="relative-box">
+    Kotak ukuran **relatif (%):** width = 50% dari elemen induk.
+  </div>
+
+  <div class="viewport-box">
+    Kotak ukuran **relatif viewport:** width = 90vw, height = 30vh.
+  </div>
+
+  <div class="font-size-test">
+    Teks dengan ukuran font menggunakan satuan em: font-size = 1.5em.
+  </div>
+
+</body>
+</html>

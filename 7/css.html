@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contoh CSS Text Lengkap</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+      line-height: 1.5;
+      color: #222;
+    }
+    h1, h2 { margin-bottom: .5em; }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .demo {
+      background: #fafafa;
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      margin-top: 6px;
+    }
+
+    /* Text Align */
+    .left { text-align: left; }
+    .center { text-align: center; }
+    .right { text-align: right; }
+    .justify { text-align: justify; }
+
+    /* Text Direction & Align start/end */
+    .rtl { direction: rtl; }
+    .ltr { direction: ltr; }
+    .start { text-align: start; }
+    .end { text-align: end; }
+
+    /* Text Decoration */
+    .underline { text-decoration: underline; }
+    .overline { text-decoration: overline; }
+    .strike { text-decoration: line-through; }
+    .wavy { text-decoration: underline wavy green; }
+    .dashed { text-decoration: overline dashed violet; }
+
+    /* Text Transform */
+    .upper { text-transform: uppercase; }
+    .lower { text-transform: lowercase; }
+    .capitalize { text-transform: capitalize; }
+
+    /* Spacing */
+    .letter-wide { letter-spacing: 2px; }
+    .letter-tight { letter-spacing: -1px; }
+    .word-wide { word-spacing: 4px; }
+    .indent { text-indent: 2em; }
+    .nowrap { white-space: nowrap; }
+    .line-tall { line-height: 1.8; }
+
+    /* Overflow */
+    .ellipsis {
+      width: 300px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      border: 1px solid #ccc;
+    }
+
+    /* Shadow */
+    .shadow {
+      font-size: 1.8rem;
+      color: limegreen;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+<body>
+  <h1>Contoh CSS Text Lengkap</h1>
+
+  <div class="card">
+    <h2>1. Text Align</h2>
+    <div class="demo left">Rata kiri</div>
+    <div class="demo center">Rata tengah</div>
+    <div class="demo right">Rata kanan</div>
+    <div class="demo justify">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla suscipit turpis vel sapien commodo, ut efficitur lorem gravida.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>2. Direction & Start/End</h2>
+    <div class="demo rtl start">Teks RTL start</div>
+    <div class="demo rtl end">Teks RTL end</div>
+    <div class="demo ltr start">Teks LTR start</div>
+    <div class="demo ltr end">Teks LTR end</div>
+  </div>
+
+  <div class="card">
+    <h2>3. Text Decoration</h2>
+    <p class="demo underline">Underline</p>
+    <p class="demo overline">Overline</p>
+    <p class="demo strike">Line-through</p>
+    <p class="demo wavy">Underline wavy green</p>
+    <p class="demo dashed">Overline dashed violet</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Text Transform</h2>
+    <p class="demo upper">huruf besar semua</p>
+    <p class="demo lower">HURUF KECIL SEMUA</p>
+    <p class="demo capitalize">ini contoh capitalize</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Text Spacing</h2>
+    <p class="demo letter-wide word-wide">Jarak huruf dan kata lebih lebar</p>
+    <p class="demo letter-tight">Jarak huruf rapat</p>
+    <p class="demo line-tall">Line-height lebih tinggi sehingga teks lebih renggang</p>
+    <p class="demo indent">
+      Baris pertama paragraf ini menjorok 2em ke dalam karena menggunakan text-indent.
+    </p>
+    <p class="demo nowrap">Teks ini tidak akan turun ke baris baru walaupun panjang (white-space: nowrap)</p>
+  </div>
+
+  <div class="card">
+    <h2>6. Text Overflow</h2>
+    <div class="demo ellipsis">
+      Ini adalah contoh teks yang sangat panjang sehingga melebihi lebar elemen dan akan dipotong menggunakan ellipsis...
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>7. Text Shadow</h2>
+    <p class="shadow">Teks dengan bayangan</p>
+  </div>
+</body>
+</html>

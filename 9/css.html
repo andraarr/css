@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh Lengkap CSS Border</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 20px;
+      line-height: 1.5;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    .section {
+      margin-top: 2em;
+      padding-top: 1em;
+      border-top: 1px solid #ccc;
+    }
+
+    /* 1. Contoh border dasar: ukuran, jenis, warna */
+    .box-basic {
+      border: 5px solid black;
+      padding: 1em;
+      margin-bottom: 1em;
+    }
+
+    /* 2. Border pada sisi tertentu */
+    .box-sides {
+      margin-bottom: 1em;
+    }
+    .box-sides .top {
+  
+  
+      border-top: 3px dashed silver;
+      padding: 1em;
+    }
+    .box-sides .bottom {
+      border-bottom: 3px dashed silver;
+      padding: 1em;
+    }
+    .box-sides .left {
+      border-left: 3px dotted blue;
+      padding: 1em;
+    }
+    .box-sides .right {
+      border-right: 3px dotted blue;
+      padding: 1em;
+    }
+
+    /* 3. Jenis‐jenis border (style) */
+    .box-styles {
+      margin-bottom: 1em;
+    }
+    .box-styles .solid {
+      border: 2px solid #333;
+      padding: 1em;
+      margin-bottom: 0.5em;
+    }
+    .box-styles .dotted {
+      border: 2px dotted #333;
+      padding: 1em;
+      margin-bottom: 0.5em;
+    }
+    .box-styles .dashed {
+      border: 2px dashed #333;
+      padding: 1em;
+      margin-bottom: 0.5em;
+    }
+    .box-styles .double {
+      border: 4px double #666;
+      padding: 1em;
+      margin-bottom: 0.5em;
+    }
+    .box-styles .none {
+      border: none;
+      padding: 1em;
+      margin-bottom: 0.5em;
+    }
+
+    /* 4. Border radius (pojok tumpul) */
+    .box-rounded {
+      border: 2px solid #008080;
+      padding: 1em;
+      margin-bottom: 1em;
+      border-radius: 16px;
+    }
+    /* contoh dengan persentase */
+    .box-rounded-percent {
+      border: 2px solid #800080;
+      padding: 1em;
+      margin-bottom: 1em;
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* 5. Border image */
+    .box-image {
+      margin-bottom: 1em;
+      padding: 1em;
+      border-width: 20px;
+      border-style: solid;
+      /* pastikan file gambar border.svg ada dalam folder yang sama */
+      border-image-source: url('border.svg');
+      border-image-slice: 30;       /* memotong gambar di 4 sisi */
+      border-image-width: 20px;     /* lebar border berdasarkan image */
+      border-image-repeat: round;   /* bagaimana pengulangan gambar border */
+      border-image-outset: 0;       /* seberapa jauh border keluar dari kotak */
+    }
+
+    /* Beberapa gaya tambahan agar tampilannya lebih jelas */
+    .box-basic, .box-sides div, .box-styles div, .box-rounded, .box-image {
+      background-color: #f9f9f9;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Contoh Lengkap CSS Border</h1>
+
+  <div class="section">
+    <h2>1. Border Dasar (Ukuran, Jenis, Warna)</h2>
+    <div class="box-basic">
+      Ini contoh border dasar: border: <strong>5px solid black</strong>.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>2. Border di Sisi Tertentu</h2>
+    <div class="box-sides">
+      <div class="top">Border atas saja</div>
+      <div class="bottom">Border bawah saja</div>
+      <div class="left">Border kiri saja</div>
+      <div class="right">Border kanan saja</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>3. Jenis‐jenis Border (Style)</h2>
+    <div class="box-styles">
+      <div class="solid">solid</div>
+      <div class="dotted">dotted</div>
+      <div class="dashed">dashed</div>
+      <div class="double">double</div>
+      <div class="none">none (tidak ada border)</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>4. Border Radius (Pojok Tumpul)</h2>
+    <div class="box-rounded">
+      Box dengan border-radius 16px
+    </div>
+    <div class="box-rounded-percent">
+      50% border-radius → bentuk lingkaran
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>5. Border Image</h2>
+    <div class="box-image">
+      Contoh border dengan gambar (border-image). Pastikan ada file <code>border.svg</code> di folder yang sama agar tampil.
+    </div>
+  </div>
+
+</body>
+</html>
